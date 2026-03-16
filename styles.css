@@ -1,8 +1,7 @@
-/*
-
-This CSS file will be included with your plugin, and
-available in the app when your plugin is enabled.
-
-If your plugin does not need CSS, delete this file.
-
-*/
+.inline-title[data-weekday]::after {
+  content: " " attr(data-weekday);
+  opacity: 0.65;
+  font-weight: 500;
+  margin-left: 0.2em;
+  white-space: nowrap;
+}
