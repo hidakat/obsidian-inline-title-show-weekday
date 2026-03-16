@@ -7,7 +7,8 @@ Obsidian で日付ベースのノート名に対して、inline title に曜日�
 - Daily note と相性が良い
 
 ## Installation
-開発版として `.obsidian/plugins/` に配置して利用してください。
+[BRAT](https://github.com/TfTHacker/obsidian42-brat)を使ってhidakat/obsidian-inline-title-show-weekdayでインストールしてください。
+開発版として `.obsidian/plugins/` に配置して利用できます。
 
 ## Development
 ```bash
