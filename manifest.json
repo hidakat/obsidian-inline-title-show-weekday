@@ -1,0 +1,9 @@
+{
+  "id": "inline-title-show-weekday",
+  "name": "Inline Title Show Weekday",
+  "version": "0.0.1",
+  "minAppVersion": "1.5.0",
+  "description": "Show weekday beside inline title for daily notes named YYYY-MM-DD.",
+  "author": "hidakat",
+  "isDesktopOnly": false
+}

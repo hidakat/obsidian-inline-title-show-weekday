@@ -1,0 +1,7 @@
+.inline-title[data-weekday]::after {
+  content: " " attr(data-weekday);
+  opacity: 0.65;
+  font-weight: 500;
+  margin-left: 0.2em;
+  white-space: nowrap;
+}
